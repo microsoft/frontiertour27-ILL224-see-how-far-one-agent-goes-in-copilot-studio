@@ -33,7 +33,7 @@ The first step in creating your agent is to establish its purpose and boundaries
 
     Help sourcing professionals determine which supplier invoice charges are supported, which should be challenged, and whether human review is required.
 
-    Read an attached invoice as the submitted case, not as proof that its charges are permitted. Use the CaldovaSupplierOps SharePoint site for current supplier, invoice, line, and quality records as well as knowledge for contracts, policy, and written approvals. Use the configured skills for fact checking, calculation, policy analysis, and PDF creation.
+    Read an attached invoice as the submitted case, not as proof that its charges are permitted. Use configured SharePoint knowledge for contracts, policy, written approvals, and quality documents from the CaldovaSupplierOps site. Use Work IQ for current supplier, invoice, line, and quality list records and permitted list updates on that site. Use the configured skills for fact checking, calculation, policy analysis, and PDF creation.
 
     Clearly separate supported charges, disputed charges, missing or conflicting information, and human-review reasons. Treat Active Quality Hold as authoritative; an open investigation alone is not a hold. Cite governed documents.
 
@@ -46,15 +46,12 @@ The first step in creating your agent is to establish its purpose and boundaries
 
     ![Remove ability to search all websites](./assets/01.5-remove-all-websites.png)
 
-    > [!NOTE]
-    > **Why:** Removing this source disables general web search. It does not restrict Work IQ to a particular SharePoint site; we'll specify the Caldova site in the agent instructions below.
-
 1. Select the **Work IQ** pill under **Tools** to open the edit tool screen.
 
     ![Select Work IQ](./assets/01.7-select-workiq.png)
 
     > [!NOTE]
-    > **Why:** Contracts, policy, approvals, and quality documents govern supplier reviews. These files are stored in SharePoint, which is accessible as a source in the Work IQ tool.
+    > **Why:** Work IQ provides access to live SharePoint list records and permitted updates. We'll also add the Caldova site as SharePoint knowledge for contracts, policy, approvals, and quality documents before testing.
 
 1. The Work IQ tool exposes a variety of sources, but we don't need all of these. Select the **check mark** next to the **OneDrive**, **Teams**, **Outlook** and **Calendar** sources to **uncheck** them and make sure they aren't available.
 
@@ -80,20 +77,16 @@ The first step in creating your agent is to establish its purpose and boundaries
 1. In the agent's **Instructions** text box, append the following to the existing instructions. Keep the purpose, action boundaries, and memory rules already entered.
 
     ```text
-    Caldova SharePoint site: [CALDOVA_SITE_URL]
+    Caldova SharePoint site: https://@lab.CloudCredential(AITour27M365E7).TenantPrefix.sharepoint.com/sites/CaldovaSupplierOps/
 
     For all supplier-assurance tasks, use only this SharePoint site and its lists and document libraries for organizational evidence and any permitted SharePoint writes. This scope also applies when using skills.
 
-    When calling Work IQ, explicitly request this site and the relevant invoice, supplier, contract, PO, batch, or quality-event identifiers. Use site or path filters when the tool supports them. Do not search across the whole tenant or use other SharePoint sites, OneDrive, Teams, Outlook, or Calendar as alternative evidence sources. Check returned source URLs before using or citing results; exclude evidence outside this site.
+    Use configured SharePoint knowledge for governing documents and Work IQ for live list records and permitted list updates. For both retrieval paths, use this site and the relevant invoice, supplier, contract, PO, batch, or quality-event identifiers. When calling Work IQ, explicitly request this site. Use site or path filters when the tool supports them. Do not search across the whole tenant or use other SharePoint sites, OneDrive, Teams, Outlook, or Calendar as alternative evidence sources. Check returned source URLs before using or citing results; exclude evidence outside this site.
 
     A user-attached invoice is submitted case input, not governed evidence of permitted charges. Verify it against this site's records and documents.
 
     If scoped retrieval fails or required evidence is missing, state what could not be verified and ask for the missing evidence or access. Do not broaden the search, invent facts, or claim the review is complete.
     ```
-
-1. Replace `[CALDOVA_SITE_URL]` in the appended instructions with the full site URL below. Use the resolved URL for your lab tenant, not the Invoice Review Requests list URL.
-
-    +++https://@lab.CloudCredential(AITour27M365E7).TenantPrefix.sharepoint.com/sites/CaldovaSupplierOps/+++
 
     > [!NOTE]
     > **Why:** A specific site and record identifiers give retrieval a narrower target and can reduce irrelevant results. Instructions guide the agent's behavior; they are not a site-level permission boundary or a guarantee of faster responses. Work IQ access still depends on the configured sources and the connected account's permissions.
@@ -102,9 +95,41 @@ The first step in creating your agent is to establish its purpose and boundaries
 
     ![Save](./assets/01.12-save.png)
 
+## Add SharePoint knowledge
+
+Contracts, policy, approvals, and quality documents govern supplier reviews. Add the prepared Caldova SharePoint site as agent knowledge. Keep Work IQ configured for live list records and permitted updates.
+
+1. On the **Build** tab, find **Knowledge** on the right-hand side and select the **+** button to add knowledge.
+
+    ![Select the plus button next to Knowledge](./assets/02.1-add-knowledge.png)
+
+1. Select **SharePoint**.
+
+    ![Select the SharePoint option](./assets/02.2-select-sharepoint.png)
+
+1. Enter the **CaldovaSupplierOps** site URL below, then select **Add**. Use the same site as in the agent instructions, not the tenant root or a list URL.
+
+    +++https://@lab.CloudCredential(AITour27M365E7).TenantPrefix.sharepoint.com/sites/CaldovaSupplierOps+++
+
+    ![Enter the site URL and select Add](./assets/02.3-add-button.png)
+
+    > [!NOTE]
+    > The screenshots show an example tenant URL and knowledge source name. Use your lab tenant's CaldovaSupplierOps URL above; your source name may differ.
+
+1. Review the knowledge details and confirm the link points to your **CaldovaSupplierOps** site, then select **Add to agent**.
+
+    ![Review the knowledge source and select Add to agent](./assets/02.4-add-to-agent.png)
+
+1. Confirm the SharePoint source appears in **Knowledge**, then select the **Save** icon in the upper right-hand corner.
+
+    ![Confirm the SharePoint knowledge source and save the agent](./assets/02.5-confirm-knowledge.png)
+
+    > [!NOTE]
+    > **Why:** SharePoint knowledge grounds answers in governing documents. Work IQ handles live list records and permitted updates. Adding knowledge does not replace Work IQ or change the connected account's SharePoint permissions.
+
 ## Test document knowledge grounding
 
-1. Select the **Preview** tab at the top or your agent to open up the testing screen.
+1. Select the **Preview** tab at the top of your agent to open up the testing screen.
 
     ![Select the preview tab](./assets/02.6-preview-tab.png)
 

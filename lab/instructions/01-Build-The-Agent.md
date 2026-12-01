@@ -152,10 +152,6 @@ Contracts, policy, approvals, and quality documents govern supplier reviews. Add
 
     ![Review citations](./assets/02.9-citations.png)
 
-1. Select the **Build** tab to go back to the configuration screen.
-
-    ![Select the build tab](./assets/02.10-build-tab.png)
-
 ## Start a supplier invoice review
 
 1. Select the **New chat** button. Copy and paste the following into the text box and press **Enter**.

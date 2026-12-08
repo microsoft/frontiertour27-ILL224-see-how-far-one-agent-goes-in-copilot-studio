@@ -19,7 +19,7 @@ In this lab, you will:
 - build a simple workflow that reviews a second supplier request;
 - publish the agent to Microsoft 365 Copilot and test it outside Copilot Studio.
 
-After the required labs, optional bonuses let you build a read-only supplier dashboard with Copilot Studio Apps or create a separate Supplier Meeting Prep Agent with Copilot Cowork.
+After the required labs, an optional bonus lets you build a read-only supplier dashboard with Copilot Studio Apps.
 
 The agent never pays an invoice, rejects a charge, changes supplier status, or issues a quality hold. It recommends; an authorized person decides.
 

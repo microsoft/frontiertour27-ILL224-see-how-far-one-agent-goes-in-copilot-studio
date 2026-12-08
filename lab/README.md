@@ -38,14 +38,11 @@ Text surrounded by `+++` becomes clickable autotype text in Skillable. Variables
 
 The final required lab follows the workflow test and makes the agent available in Microsoft 365 Copilot, verifying its published behavior using read-only case prompts. Channel installation must be enabled before the session; organization-wide catalog submission is not required.
 
-### Optional bonuses
+### Optional bonus
 
 1. [Build the Supplier Assurance Dashboard](./instructions/06-Bonus-Build-The-Supplier-Dashboard.md) (15-20 additional minutes).
-2. [Create a Supplier Meeting Prep Agent with Copilot Cowork](./instructions/07-Bonus-Create-An-Agent-With-Cowork.md) (15-20 additional minutes).
 
-The Apps bonus displays the recorded Astor Ridge review and the completed Northwind workflow response. It follows publishing and is not required to complete the workshop. Allow additional time beyond the base workshop for either bonus.
-
-Use Cowork's Copilot Studio skill to create and refine a separate, read-only agent that prepares evidence-based supplier meeting agendas. The bonus requires the Frontier artifact-creation capability and leaves the new agent as a draft; it does not change the main Supplier Assurance Agent.
+The Apps bonus displays the recorded Astor Ridge review and the completed Northwind workflow response. It follows publishing and is not required to complete the workshop. Allow additional time beyond the base workshop for the bonus.
 
 ## Lab files
 

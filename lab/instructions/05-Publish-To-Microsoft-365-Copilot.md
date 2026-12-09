@@ -60,4 +60,4 @@ Now it's time to make your agent available to others in your org.
 
     ![Review](./assets/06.12-review-response.png)
 
-Congratulations. The required lab is complete. If time permits, select **Next** to see how to create an app in Copilot Studio and build an agent from Coplot Cowork. Otherwise, skip the bonuses and select **Submit** when the lab completion screen appears.
+Congratulations. The required lab is complete. If time permits, select **Next** to see how to create an app in Copilot Studio. Otherwise, skip the bonus and select **Submit** when the lab completion screen appears.

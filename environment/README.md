@@ -46,7 +46,7 @@ Use the same provisioned site and data as the preceding exercises. The dashboard
 
 ### Microsoft 365 Copilot final lab
 
-The [final required publishing lab](../lab/instructions/05-Publish-To-Microsoft-365-Copilot.md) adds approximately 10-15 minutes directly after the workflow test, before either optional bonus. Validate the full flow with a learner account before delivery:
+The [final required publishing lab](../lab/instructions/05-Publish-To-Microsoft-365-Copilot.md) adds approximately 10-15 minutes directly after the workflow test, before the optional dashboard bonus. Validate the full flow with a learner account before delivery:
 
 - The assigned account can use Microsoft 365 Copilot and has the licenses and capacity required by the agent.
 - The agent uses **Authenticate with Microsoft**.
@@ -56,14 +56,6 @@ The [final required publishing lab](../lab/instructions/05-Publish-To-Microsoft-
 - The published session reads the governed SharePoint sources and returns the expected Astor Ridge and policy-boundary results without business-data writes.
 
 Rehearse publication, installation, propagation, and source access in the event tenant. Capture the actual new-experience installation steps and screenshots; the general Teams installation documentation also covers the standard harness and is not proof that every entry point is identical. Do not require administrators to approve a catalog submission during the timed lab.
-
-### Optional Copilot Cowork bonus
-
-The [Cowork agent-creation bonus](../lab/instructions/07-Bonus-Create-An-Agent-With-Cowork.md) adds approximately 15-20 minutes and requires the **Copilot Studio skill** for artifact creation in the **Frontier** preview, not merely general Cowork access.
-
-Before offering it, verify that the learner can use Cowork with billing enabled, resolve the assigned DevOne environment, create a separate draft agent there, configure read-only Caldova retrieval, update the saved instructions, and invoke or preview the resulting agent. Rehearse the creation approvals and capture screenshots.
-
-The bonus creates only a **Caldova Supplier Meeting Prep Agent** draft. It must not modify the main Supplier Assurance Agent, publish or share the new agent, bind it to the existing workflow, or introduce business-data writes. If the preview capability is unavailable, omit the bonus rather than substituting browser automation or a one-time Cowork output.
 
 ## SharePoint site
 

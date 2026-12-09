@@ -15,9 +15,8 @@ Review the [lab overview](../lab/README.md), then complete each section in order
 
 For self-paced use, provision the prerequisites in the [environment guide](../environment/README.md) first. Skillable variables shown in the instructions must be replaced with values from your own environment.
 
-## Optional bonuses
+## Optional bonus
 
 1. [Build the Supplier Assurance Dashboard](../lab/instructions/06-Bonus-Build-The-Supplier-Dashboard.md) (15-20 additional minutes).
-2. [Create a Supplier Meeting Prep Agent with Copilot Cowork](../lab/instructions/07-Bonus-Create-An-Agent-With-Cowork.md) (15-20 additional minutes; requires the Frontier Copilot Studio skill).
 
-Both bonuses follow the required publishing lab and can be skipped independently.
+The bonus follows the required publishing lab and can be skipped.
